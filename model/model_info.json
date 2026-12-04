@@ -1,0 +1,20 @@
+{
+  "class_names": [
+    "medium",
+    "menir",
+    "premium"
+  ],
+  "img_size": [
+    224,
+    224
+  ],
+  "n_foto": 60,
+  "n_petak": 480,
+  "n_foto_latih": 48,
+  "n_foto_validasi": 12,
+  "akurasi_foto_validasi": 1.0,
+  "resep": "MobileNetV2 ImageNet + fine-tuning 30 lapisan terakhir (BatchNorm beku), sama dengan konfigurasi imagenet+finetune v5",
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2",
+  "tanggal": "2026-12-04"
+}
